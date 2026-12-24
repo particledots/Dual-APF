@@ -76,7 +76,7 @@ jobs:
 
   build-macos:
     name: Build AU + VST3 (macOS)
-    runs-on: macos-26     # Apple silicon runner
+    runs-on: macos-15     # Apple silicon runner (macos-26 had no free runner on 2026-12-24)
     permissions:
       contents: write     # only to put the finished package into a private draft release (last step)
     steps:
