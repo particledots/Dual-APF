@@ -1,0 +1,18 @@
+0 routing v1 | Routing | range 0.0000..4.0000 step 1.0000 | default 2.0000 | choices Channel 1;Parallel;Series;Mono to stereo;Stereo
+1 phase1 v1 | Channel 1 Phase | range 0.0000..1.0000 step 0.0000 | default 0.4500
+2 poles1 v1 | Channel 1 Poles | range 0.0000..1.0000 step 1.0000 | default 1.0000 | choices 1-pole;2-pole
+3 cv1Source v1 | Channel 1 CV | range 0.0000..3.0000 step 1.0000 | default 1.0000 | choices Off;LFO 1;LFO 2;Side chain
+4 cv1Amount v1 | Channel 1 CV Amount | range -1.0000..1.0000 step 0.0000 | default 0.3000
+5 phase2 v1 | Channel 2 Phase | range 0.0000..1.0000 step 0.0000 | default 0.6500
+6 cv2Source v1 | Channel 2 CV | range 0.0000..3.0000 step 1.0000 | default 2.0000 | choices Off;LFO 1;LFO 2;Side chain
+7 cv2Amount v1 | Channel 2 CV Amount | range -1.0000..1.0000 step 0.0000 | default 0.3000
+8 keys v1 | Keys | range 0.0000..1.0000 step 0.0000 | default 1.0000
+9 glide v1 | Glide | range 0.0000..1.0000 step 0.0000 | default 0.0000
+10 lfo1Rate v1 | LFO 1 Rate | range 0.0000..1.0000 step 0.0000 | default 0.4180
+11 lfo1Shape v1 | LFO 1 Shape | range 0.0000..6.0000 step 1.0000 | default 0.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+12 lfo1Sync v1 | LFO 1 Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+13 lfo2Rate v1 | LFO 2 Rate | range 0.0000..1.0000 step 0.0000 | default 0.3730
+14 lfo2Shape v1 | LFO 2 Shape | range 0.0000..6.0000 step 1.0000 | default 1.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+15 lfo2Sync v1 | LFO 2 Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+16 mix v1 | Mix | range 0.0000..1.0000 step 0.0000 | default 0.5000
+17 level v1 | Level | range 0.0000..1.0000 step 0.0000 | default 0.7917
