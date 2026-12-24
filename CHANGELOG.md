@@ -15,4 +15,6 @@ The first build, with everything in the approved plan.
 - Checks: the engine self-test (flat level and exact phase at 44.1, 48 and 96 kHz, every number in the README's table), the
   plugin-layer check, auval and pluginval as hard gates, engine CPU under 2% of one core.
 
-Logic test: not done yet.
+Logic test (both Macs, 2026-12-24, run 51653682365): works, no issues. Sweeping and about as loud as bypassed; no crackles
+dragging Phase or changing Routing; zoom and settings saved and reopened; Mono to Stereo wide; Bar Sweep in time; Keyed
+Notches following the notes; Ogdoad's mapper moving Channel 1 Phase.

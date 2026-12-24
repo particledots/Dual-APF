@@ -8,7 +8,7 @@ not affiliated with Instruō. The module is analogue; its manual was used only t
 In Logic: **Audio Units > particledots > DUAL-APF** (Audio FX slot), or **AU MIDI-controlled Effects > particledots >
 DUAL-APF** (instrument slot of a Software Instrument track).
 
-Status: **0.1.0 (milestone 1, the only one planned) is built; the Logic test is still to come** (see Test results).
+Status: **finished. 0.1.0 (milestone 1, the only one planned) tested in Logic on both Macs and works.**
 
 ## What you will and will not hear
 
@@ -140,6 +140,8 @@ and 21° below 10 kHz at 44.1 kHz, 6° and 17° at 48 kHz, 2° and 4° at 96 kHz
 - Feedback around the filters (a stronger, more resonant phaser). Not on the module.
 - An envelope as a CV source.
 - Built-in oscillators, as in Resona 0-47.
+- Tidy, with the next build: the description stored inside the plugin file (not shown in Logic's menus) is cut short after
+  "inspired by the Instruo dapf", because of a semicolon in `plugin/CMakeLists.txt`.
 
 ## How it is built and checked
 
@@ -175,4 +177,17 @@ License, `plugin/Fonts/OFL-Marcellus.txt`), both built into the plugin.
 
 ## Test results
 
-**Milestone 1 (0.1.0)**: not tested in Logic yet.
+**Milestone 1 (0.1.0), 2026-12-24: works.** M4 Mac mini (macOS Tahoe, Logic Pro 11.2.2) and Intel Mac (macOS 12.7.8, Logic
+Pro 10.7.8), run 51653682365. Bryn's report: "everything works perfectly and as described. no issues that i could detect".
+
+The test list, on both Macs:
+
+- Installed with the installer; as an Audio FX on a stereo track: a clear sweeping sound, about as loud as with the plugin off.
+- Both Phase sliders dragged quickly from end to end and all five Routing choices while playing: no crackles or pops.
+- Zoom 150% and the settings, saved and reopened: came back.
+
+And on at least one Mac:
+
+- Mono to Stereo Phase-Shifting on headphones: wide and moving. Bar Sweep: once per bar, in time with the song.
+- As an AU MIDI-controlled effect with a side chain, Keyed Notches: the sound follows the notes.
+- Ogdoad and its mapper on the same track, Learn on Channel 1 Phase: the slider moves.
